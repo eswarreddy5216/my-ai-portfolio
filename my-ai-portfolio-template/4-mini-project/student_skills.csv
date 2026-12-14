@@ -1,0 +1,81 @@
+student_id,branch,cgpa,aptitude_score,coding_score,skills,target_role
+STU001,CIVIL,6.36,48,94,Communication;Design;HTML,Mechanical Design Engineer
+STU002,CSE,8.21,60,94,Python;Linux;AWS;Networking;Azure;CI/CD,Cloud Engineer
+STU003,EEE,6.91,62,68,HTML;Debugging;C;UART;Excel;Python,Embedded Systems Engineer
+STU004,CSE,9.03,93,93,SQL;Teamwork;Excel;Algorithms;Problem Solving;Data Structures,Software Developer
+STU005,CSE,8.11,43,30,HTML;Teamwork;Leadership,Cybersecurity Analyst
+STU006,CIVIL,6.45,80,51,Teamwork;CATIA;Design;ANSYS;Excel;GD&T;C;Problem Solving;Manufacturing,Mechanical Design Engineer
+STU007,CIVIL,9.76,63,66,CATIA;Manufacturing;C;Design;HTML;SQL;材料 Science;GD&T,Mechanical Design Engineer
+STU008,AIML,6.87,62,97,SQL;Java;Data Visualization;Pandas,Data Analyst
+STU009,CIVIL,6.86,66,96,Python;Excel;Java;GD&T,Mechanical Design Engineer
+STU010,MECH,6.16,41,39,HTML;Git;Excel;Leadership;Design;CATIA;Communication;Python,Mechanical Design Engineer
+STU011,IT,9.68,36,39,C;Problem Solving;SQL;Pandas;Java;HTML;Communication;Teamwork;Statistics,Data Analyst
+STU012,CIVIL,6.85,57,89,Problem Solving;ANSYS;Teamwork;Git;Manufacturing;Design;AutoCAD;Leadership;Excel,Mechanical Design Engineer
+STU013,CSE,8.2,97,27,MATLAB;Git;JavaScript;SQL;Excel;Python;Communication;Problem Solving;HTML,Web Developer
+STU014,CSE,9.71,51,41,Teamwork;REST API;HTML;React;MATLAB;CSS;Leadership;C;Problem Solving,Web Developer
+STU015,CIVIL,8.82,60,64,Manufacturing;Communication;SQL;Git;材料 Science;Java;HTML,Mechanical Design Engineer
+STU016,EEE,7.15,64,53,C;Python;VLSI;SQL;HTML;Analog Electronics,Electronics Engineer
+STU017,CSE,6.91,97,52,Java;Git;MATLAB;Python;Algorithms;C;REST API;SQL,Software Developer
+STU018,MECH,6.18,90,70,HTML;MATLAB;Python;Design;C;Excel;材料 Science;ANSYS,Mechanical Design Engineer
+STU019,EEE,9,48,56,Analog Electronics;VLSI;HTML;Microcontrollers;Excel;MATLAB,Electronics Engineer
+STU020,IT,9.3,44,81,HTML;Excel;Pandas;MATLAB;Statistics;Communication;Power BI,Data Analyst
+STU021,AIML,9.68,65,46,Python;HTML;Linux,Cloud Engineer
+STU022,EEE,9.74,68,83,Microcontrollers;Git;Analog Electronics;Verilog;HTML;Digital Electronics,Electronics Engineer
+STU023,ECE,8.74,42,65,HTML;SQL;PCB Design;VLSI;C;Python;Digital Electronics;Problem Solving,Electronics Engineer
+STU024,CSE,8.18,65,76,HTML;Algorithms;Python;REST API;Java;C++;Leadership,Software Developer
+STU025,CSE,8.43,75,58,MATLAB;Python;AWS;Excel,Cloud Engineer
+STU026,IT,8.38,93,65,Communication;Excel;JavaScript;Problem Solving,Web Developer
+STU027,AIML,9.78,44,93,HTML;Problem Solving;MATLAB,Data Analyst
+STU028,IT,6.94,91,94,Docker;Problem Solving;AWS;Git;Kubernetes,Cloud Engineer
+STU029,CIVIL,6.86,48,95,SQL;AutoCAD;C;Teamwork;ANSYS;Java;CATIA,Mechanical Design Engineer
+STU030,IT,9.21,97,57,Git;Problem Solving;React;C;Java,Web Developer
+STU031,AIML,5.98,77,41,C;MATLAB;Statistics,Data Analyst
+STU032,CIVIL,6.25,54,94,Java;C;Git;AutoCAD,Mechanical Design Engineer
+STU033,CSE,9.4,61,56,Node.js;Java;JavaScript;HTML;MATLAB;SQL;C,Web Developer
+STU034,CIVIL,9.7,57,77,C;Git;GD&T;Design;Manufacturing,Mechanical Design Engineer
+STU035,CSE,8.95,48,73,Leadership;Java;Pandas;HTML;MATLAB;Power BI;Statistics;Excel,Data Analyst
+STU036,AIML,8.44,86,67,MATLAB;Power BI;HTML;Communication;Data Visualization;Statistics;C;Problem Solving;Python,Data Analyst
+STU037,ECE,8.12,68,29,Debugging;Problem Solving;Python;Leadership;Teamwork;C;Embedded C;RTOS;Microcontrollers,Embedded Systems Engineer
+STU038,CSE,6.56,40,80,Problem Solving;Teamwork;Excel;Azure;Networking;Communication,Cloud Engineer
+STU039,CSE,8.45,50,63,HTML;Networking;Problem Solving;Excel;Python;Teamwork;Kubernetes;Communication;Leadership,Cloud Engineer
+STU040,MECH,9.56,57,97,Git;Problem Solving;Excel;Teamwork;GD&T;ANSYS;材料 Science;HTML,Mechanical Design Engineer
+STU041,ECE,8.23,76,84,Digital Electronics;Problem Solving;C;VLSI;Microcontrollers;Git;SQL,Electronics Engineer
+STU042,EEE,6.14,77,36,Microcontrollers;C;SQL;Git;Python;Excel;Verilog;Leadership,Electronics Engineer
+STU043,AIML,9.74,44,83,Problem Solving;Power BI;Java;HTML;Excel;Python;Leadership;C,Data Analyst
+STU044,EEE,9.37,48,79,Leadership;Java;MATLAB;I2C;RTOS;Teamwork;Problem Solving;C,Embedded Systems Engineer
+STU045,IT,9.6,91,89,HTML;Python;Teamwork;Power BI;SQL;Communication;Excel;Leadership;Data Visualization,Data Analyst
+STU046,EEE,6.79,70,91,SQL;Python;Teamwork;Git,Electronics Engineer
+STU047,EEE,7.14,45,42,Git;Microcontrollers;Communication;I2C;Debugging,Embedded Systems Engineer
+STU048,IT,7.12,94,78,Statistics;Git;Power BI;SQL;Pandas;HTML,Data Analyst
+STU049,CSE,5.82,80,63,C;Pandas;Java;Problem Solving;Git;Python;MATLAB;HTML;Communication,Data Analyst
+STU050,AIML,7.14,86,46,Excel;Git;HTML;SQL;Data Structures;OOP;C;Python;Teamwork,Software Developer
+STU051,AIML,8.45,45,79,Python;Leadership;Problem Solving;C,Software Developer
+STU052,IT,6.65,76,68,Linux;Communication;Excel;Problem Solving,Cybersecurity Analyst
+STU053,AIML,5.88,41,69,Excel;REST API;MATLAB;Java;Git,Software Developer
+STU054,IT,7.69,49,97,Java;Python;SQL;C;HTML;Problem Solving;C++;Excel;Communication,Software Developer
+STU055,IT,6.23,38,64,Communication;Leadership;Cryptography;Cybersecurity;Excel;Git;Python;Ethical Hacking,Cybersecurity Analyst
+STU056,MECH,8.54,50,97,材料 Science;CATIA;Design;ANSYS;Teamwork;Git,Mechanical Design Engineer
+STU057,AIML,8.39,36,78,C;Leadership;Data Visualization;SQL;Teamwork,Data Analyst
+STU058,AIML,9.37,93,44,Excel;Teamwork;Communication,Software Developer
+STU059,EEE,8.17,76,56,Python;Debugging;SQL;Java;Git;SPI;Excel;Problem Solving,Embedded Systems Engineer
+STU060,AIML,8.24,83,68,HTML;Power BI;Java;Communication;Problem Solving,Data Analyst
+STU061,CSE,9.32,70,96,Problem Solving;Cryptography;SQL;Wireshark;HTML;Excel;Ethical Hacking;Java;Git,Cybersecurity Analyst
+STU062,CSE,8.02,65,85,AWS;Git;Excel;SQL,Cloud Engineer
+STU063,CIVIL,6.77,82,85,AutoCAD;CATIA;Teamwork;Design;Excel;Leadership,Mechanical Design Engineer
+STU064,MECH,6.81,50,49,C;Problem Solving;Leadership;Java;Communication;GD&T,Mechanical Design Engineer
+STU065,ECE,9.71,71,37,SQL;UART;SPI;MATLAB;Java;RTOS;Problem Solving;Communication,Embedded Systems Engineer
+STU066,AIML,8.63,51,60,Communication;Data Visualization;Excel;Statistics;Python,Data Analyst
+STU067,CSE,9.29,71,85,Problem Solving;Data Structures;Communication;Excel;Leadership;Git;Java,Software Developer
+STU068,EEE,6.26,43,76,MATLAB;Analog Electronics;Teamwork;Java;Communication,Electronics Engineer
+STU069,EEE,8.03,88,53,Embedded C;RTOS;HTML;Communication;Microcontrollers;Arduino;MATLAB,Embedded Systems Engineer
+STU070,AIML,8.28,47,51,Java;MATLAB;Communication;Excel;Docker;C,Cloud Engineer
+STU071,CIVIL,6.43,87,82,CATIA;Manufacturing;Design;HTML;MATLAB,Mechanical Design Engineer
+STU072,CIVIL,6.08,64,58,SolidWorks;Design;Teamwork;C;Java,Mechanical Design Engineer
+STU073,AIML,9.11,44,32,Networking;Excel;Azure;Git;Teamwork;AWS;Docker,Cloud Engineer
+STU074,IT,9.57,98,81,Teamwork;Python;CSS;REST API;Leadership;Node.js;Git,Web Developer
+STU075,CSE,5.9,64,98,Excel;Teamwork;CI/CD,Cloud Engineer
+STU076,MECH,6.53,90,87,Communication;HTML;SolidWorks;Manufacturing;Python;MATLAB;Problem Solving;Design;GD&T,Mechanical Design Engineer
+STU077,CSE,6.44,87,88,Git;Problem Solving;HTML;Cybersecurity;MATLAB,Cybersecurity Analyst
+STU078,ECE,6.26,86,90,Java;C;MATLAB;Algorithms;Data Structures;Excel,Software Developer
+STU079,AIML,8.3,41,51,HTML;Pandas;Python;Power BI;Teamwork;Data Visualization;Problem Solving;Communication,Data Analyst
+STU080,ECE,7.74,38,55,Problem Solving;C;HTML;Teamwork,Software Developer
