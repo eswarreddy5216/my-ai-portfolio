@@ -52,6 +52,9 @@ readiness score =
   + (aptitude score × 0.25)
   + (coding score × 0.30)
   + (target-role skill coverage × 100 × 0.20)
+
+
+link = https://my-ai-portfolio-fgeprmawwzuweph3bqpuqy.streamlit.app/
 ```
 
 The fixed weights are **CGPA 25%**, **aptitude 25%**, **coding 30%**, and **target-role skill coverage 20%**. Skill coverage is the percentage of the role's configured required skills present in the student's semicolon-separated skills list; comparison is case-insensitive.
